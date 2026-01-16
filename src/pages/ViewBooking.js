@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import axios from "axios";
 
 export default function ViewBooking() {
@@ -30,17 +29,6 @@ export default function ViewBooking() {
 
     return (
         <>
-            {/* Header */}
-            <div className="container-fluid bg-success mb-5">
-                <div className="row p-3 text-white">
-                    <div className="col-md-4 d-flex justify-content-end">
-                        <Link to="/" className="nav-link text-danger">
-                            <h5>Home</h5>
-                        </Link>
-                    </div>
-                </div>
-            </div>
-
             {/* Booking Table */}
             <div className="container-fluid d-flex justify-content-center mt-5">
                 <div className="col-md-9 table-responsive">

@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 // import HeaderPage from "./Header";
 
-export default function LoginPage() {
+export default function Login() {
     let navigate = useNavigate();
 
     const [user, setUser] = useState({

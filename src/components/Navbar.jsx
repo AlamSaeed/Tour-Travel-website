@@ -2,7 +2,7 @@ import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import React, { useState, useEffect } from "react";
 
-export default function HeaderPage() {
+export default function Navbar() {
   const navigate = useNavigate();
   const [data1, setData1] = useState("");
 

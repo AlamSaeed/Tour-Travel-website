@@ -1,4 +1,4 @@
-export default function CarouselPage() {
+export default function Carousel() {
   return (
     <div className="container mt-5 g-0 shadow">
       <div className="row">

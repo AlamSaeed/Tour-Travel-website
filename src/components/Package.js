@@ -31,16 +31,7 @@ const Package = () => {
   return (
 
     <>
-      <div className="container-fluid bg-success mb-5">
-        <div className="row justify-content-center">
-          <div className='col-md-7 p-3 text-white d-flex justify-content-between'>
-            <h3>{cardCount} Package Available</h3>
-            <div className='col-md-4 d-flex justify-content-end '>
-              <Link to="/" className="nav-link text-warning"><h5>Home</h5></Link>
-            </div>
-          </div>
-        </div>
-      </div>
+    <h2 className='text-center my-5'>{cardCount} Package Available</h2>
       {
         packageData.map((item) =>
 

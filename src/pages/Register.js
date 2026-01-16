@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import axios from "axios";
-export default function RegisterPage(){
+export default function Register(){
 const[user,setUser]=useState({
     fname:"",
     email:"",
@@ -14,7 +14,6 @@ const[user,setUser]=useState({
 //input handler
 const InputHandler =(e)=>{
     setUser({...user,[e.target.name]:e.target.value})
-
 }
 
  const RegisterUser = async (e) => {
@@ -31,10 +30,6 @@ const InputHandler =(e)=>{
     }
   };
 
-
-
-
-
     return(<>
    <div className="container mt-5">
     <form onSubmit={RegisterUser} autoComplete="off">
@@ -46,11 +41,11 @@ const InputHandler =(e)=>{
             </div>
 
             <div className="mb-3">
-                <input type="text" placeholder="Enter Your Email" className="form-control" name="email" value={user?.email} onChange={InputHandler}/>
+                <input type="email" placeholder="Enter Your Email" className="form-control" name="email" value={user?.email} onChange={InputHandler}/>
             </div>
 
             <div className="mb-3">
-                <input type="text" placeholder="Enter Your Mobile" className="form-control" name="mobile" value={user?.mobile} onChange={InputHandler}/>
+                <input type="number" placeholder="Enter Your Mobile" className="form-control" name="mobile" value={user?.mobile} onChange={InputHandler}/>
             </div>
 
             <div className="mb-3">
